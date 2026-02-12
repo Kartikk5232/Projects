@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kartik Kurtade — Portfolio</title>
+  <meta name="description" content="Portfolio of Kartik Kurtade, CSBS 3rd year B.Tech student.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- ================= Header ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <div class="avatar" aria-hidden="true">Kk</div>
+        <span>Kartik Kurtade</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="menu">☰</button>
+        <ul id="menu" class="menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <!-- Resume link added -->
+          <li><a href="Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </header>
+
+  <!-- ================= Hero Section ================= -->
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">CSBS · 3rd Year B.Tech</p>
+          <h1>Hi, I'm <span class="accent">Kartik Kurtade</span>.</h1>
+          <p class="lead">
+            Aspiring software engineer focused on frontend web development and core programming.
+            I’m seeking an opportunity to apply my skills, learn continuously, and contribute to impactful products.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact Me</a>
+            <a class="btn primary resume" href="Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          </div>
+
+          <ul class="links">
+            <li><a href="mailto:kartikkurtade5232@gmail.com" target="_blank" rel="noopener">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/kartikkurtade" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/kartikk5232" target="_blank" rel="noopener">GitHub</a></li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <div class="avatar xl" aria-hidden="true">Kk</div>
+          <ul class="quick-facts">
+            <li><strong>Department:</strong> CSBS</li>
+            <li><strong>PRN:</strong> RBT23CB020</li>
+            <li><strong>Roll No.:</strong> 28</li>
+            <li><strong>Email:</strong> kartikkurtade5232@gmail.com</li>
+            <li><strong>Interests:</strong> Frontend, Software Dev</li>
+            <li><strong>Languages:</strong> Python, C++, Java</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= About ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>
+          I'm a 3rd-year B.Tech student in <strong>CSBS</strong>. I enjoy building clean, responsive web
+          interfaces and solving algorithmic problems. My goal is to specialize in a core development domain
+          and grow into a full-stack engineer.
+        </p>
+        <div class="cards">
+          <article class="card">
+            <h3>Career Objective</h3>
+            <p>To secure a software engineering role where I can apply my programming and web development skills,
+              learn rapidly, and contribute to impactful digital products.</p>
+          </article>
+          <article class="card">
+            <h3>What I'm Learning</h3>
+            <ul class="bullets">
+              <li>Modern JavaScript</li>
+              <li>Responsive layouts & accessibility</li>
+              <li>Data structures & algorithms</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Skills ================= -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="grid-2">
+          <div>
+            <h3>Programming</h3>
+            <ul class="tags">
+              <li>Python</li>
+              <li>C++</li>
+              <li>Java</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>SQL/MongoDb</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Tools & Workflow</h3>
+            <ul class="tags">
+              <li>VS Code</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Projects ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+
+        <article class="project">
+          <div class="project-meta">
+            <h3>Task Manager App</h3>
+            <p class="stack">JS · LocalStorage · CSS · HTML</p>
+          </div>
+          <p class="project-desc">
+            A simple task manager application to add, edit, and delete daily tasks.
+            Data is saved locally in the browser using LocalStorage.
+            Includes a responsive interface and dark/light theme support.
+          </p>
+          <div class="project-actions">
+            <a class="btn small" href="https://todoskk5232.ccbp.tech" target="_blank" rel="noopener">Live</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <h3>Wikipedia Search</h3>
+            <p class="stack">HTML · CSS · JavaScript</p>
+          </div>
+          <p class="project-desc">
+            A web application that allows users to search any information directly from Wikipedia.
+          </p>
+          <div class="project-actions">
+            <a class="btn small" href="https://wikipediakk52.ccbp.tech" target="_blank" rel="noopener">Live</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= Academics ================= -->
+    <section id="academics" class="section alt">
+      <div class="container">
+        <h2>Academics</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+                <th>Passout Year</th>
+                <th>Score/CGPA</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>10th Standard</td>
+                <td>Oxford Global School</td>
+                <td>2021</td>
+                <td>91%</td>
+              </tr>
+              <tr>
+                <td>12th Standard</td>
+                <td>MGM College</td>
+                <td>2023</td>
+                <td>80%</td>
+              </tr>
+              <tr>
+                <td>B.Tech (CSBS) — 3rd Year</td>
+                <td>JSPM RSCOE</td>
+                <td>2027</td>
+                <td>7.90</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>If you’d like to discuss opportunities or collaborate, feel free to reach out.</p>
+        <form class="contact-form" action="mailto:kartikkurtade5232@gmail.com" method="post" enctype="text/plain">
+          <div class="grid-2">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required>
+            </label>
+          </div>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Kartik Kurtade · Built with HTML, CSS & JS</p>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- ================= Script ================= -->
+  <script>
+    // Set year dynamically
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    // Mobile menu toggle
+    const nav = document.querySelector('.nav');
+    const toggle = document.querySelector('.menu-toggle');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const isOpen = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    // Theme toggle (Dark / Light)
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+
+    function setTheme(mode) {
+      if (mode === 'light') { root.classList.add('light'); localStorage.setItem('theme', 'light'); }
+      else { root.classList.remove('light'); localStorage.setItem('theme', 'dark'); }
+    }
+    setTheme(localStorage.getItem('theme') || 'dark');
+
+    if (themeToggle) {
+      themeToggle.addEventListener('click', () => {
+        const current = root.classList.contains('light') ? 'light' : 'dark';
+        setTheme(current === 'light' ? 'dark' : 'light');
+      });
+    }
+  </script>
+
+  <!-- ================= CSS ================= -->
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --panel: #11162a;
+      --text: #e8ecf1;
+      --muted: #aab3c5;
+      --accent: #4f8cff;
+      --border: #202844;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: linear-gradient(180deg, rgba(11, 15, 25, 0.95), rgba(11, 15, 25, 0.6));
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .8rem 0;
+    }
+
+    .brand {
+      display: flex;
+      gap: .6rem;
+      align-items: center;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--panel);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      border: 1px solid var(--border);
+    }
+
+    .avatar.xl {
+      width: 120px;
+      height: 120px;
+      font-size: 2rem;
+      margin: auto;
+    }
+
+    .nav .menu {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .nav a {
+      color: var(--muted);
+      text-decoration: none;
+      padding: .4rem .6rem;
+      border-radius: 8px;
+    }
+
+    .nav a:hover {
+      background: var(--panel);
+      color: var(--text);
+    }
+
+    .menu-toggle {
+      display: none;
+    }
+
+    .theme-toggle {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: .45rem .6rem;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 4rem 0 2rem;
+      background: radial-gradient(1200px 500px at 80% -10%, rgba(79, 140, 255, 0.18), transparent 60%);
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      color: var(--muted);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      font-size: .8rem;
+      margin: 0 0 .75rem;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.1;
+      margin: 0 0 1rem;
+    }
+
+    .accent {
+      color: var(--accent);
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 60ch;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.25rem 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: .7rem 1rem;
+      border-radius: 12px;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      cursor: pointer;
+      background: var(--panel);
+      transition: 0.3s;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      border-color: transparent;
+      color: white;
+    }
+
+    .btn.primary:hover {
+      opacity: 0.85;
+    }
+
+    .btn.ghost {
+      background: transparent;
+    }
+
+    .btn.small {
+      padding: .45rem .7rem;
+    }
+
+    .links {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0;
+    }
+
+    .links a {
+      color: var(--muted);
+    }
+
+    .links a:hover {
+      color: var(--text);
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #0d1222, #0a0f1b);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.2rem;
+      box-shadow: var(--shadow);
+    }
+
+    .quick-facts {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 0;
+      color: var(--muted);
+    }
+
+    .quick-facts li {
+      padding: .2rem 0;
+    }
+
+    .section {
+      padding: 3rem 0;
+    }
+
+    .section.alt {
+      background: #0d1222;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1rem;
+      box-shadow: var(--shadow);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem;
+      list-style: none;
+      padding: 0;
+      margin: .5rem 0 0;
+    }
+
+    .tags li {
+      background: #0d1324;
+      border: 1px solid var(--border);
+      padding: .35rem .6rem;
+      border-radius: 999px;
+      color: var(--muted);
+    }
+
+    .project {
+      padding: 1rem;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 1rem;
+      background: #0a0f1b;
+    }
+
+    .project-meta {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .stack {
+      color: var(--muted);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    th,
+    td {
+      padding: .8rem;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    thead th {
+      background: #0d1324;
+      color: var(--muted);
+    }
+
+    .contact-form {
+      display: grid;
+      gap: .9rem;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: .7rem .8rem;
+      border-radius: 10px;
+      background: #0d1224;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .site-footer {
+      padding: 2rem 0;
+      border-top: 1px solid var(--border);
+      background: #0b0f19;
+      color: var(--muted);
+    }
+
+    .site-footer .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .to-top {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .to-top:hover {
+      color: var(--text);
+    }
+
+    @media(max-width:900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media(max-width:720px) {
+      .nav .menu {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-block;
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--text);
+        padding: .45rem .6rem;
+        border-radius: 10px;
+      }
+
+      .nav.open .menu {
+        display: flex;
+      }
+    }
